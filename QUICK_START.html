@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Quick Start Guide - Pallium Canada Product Catalogue</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #f5f5f5;
+            color: #242656;
+            line-height: 1.6;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #242656;
+            border-bottom: 3px solid #667E08;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #667E08;
+            margin-top: 30px;
+        }
+        .step {
+            background: #E2EDF6;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #667E08;
+        }
+        .step-number {
+            background: #667E08;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        .warning {
+            background: #fff3cd;
+            border: 2px solid #856404;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .success {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+        ul {
+            line-height: 2;
+        }
+        .button {
+            background: #667E08;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px 10px 10px 0;
+            font-weight: bold;
+        }
+        .button:hover {
+            background: #556607;
+        }
+        .file-list {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Quick Start Guide</h1>
+        <p><strong>Pallium Canada Product Catalogue</strong> - Updated with new branding</p>
+        
+        <div class="warning">
+            <strong>⚠️ IMPORTANT:</strong> The search and filter features will NOT work unless both <code>index.html</code> and <code>app.js</code> are in the same folder!
+        </div>
+        
+        <h2>📁 Required Files</h2>
+        <div class="file-list">
+            ✓ index.html (main page)<br>
+            ✓ app.js (search & filter functionality)<br>
+            ℹ️ BRANDING_UPDATES.md (documentation)<br>
+            ℹ️ TEST_PAGE.html (troubleshooting tool)
+        </div>
+        
+        <h2>🎯 How to Use</h2>
+        
+        <div class="step">
+            <div class="step-number">Step 1</div>
+            <strong>Download All Files</strong>
+            <p>Make sure you have downloaded both <code>index.html</code> and <code>app.js</code> to your computer.</p>
+        </div>
+        
+        <div class="step">
+            <div class="step-number">Step 2</div>
+            <strong>Keep Files Together</strong>
+            <p>Put both files in the <strong>same folder</strong>. They must be together for the application to work.</p>
+            <div class="file-list">
+                📁 My Folder<br>
+                &nbsp;&nbsp;&nbsp;📄 index.html<br>
+                &nbsp;&nbsp;&nbsp;📄 app.js
+            </div>
+        </div>
+        
+        <div class="step">
+            <div class="step-number">Step 3</div>
+            <strong>Open in Browser</strong>
+            <p>Double-click <code>index.html</code> to open it in your web browser.</p>
+            <p><em>Or right-click → Open with → Your preferred browser</em></p>
+        </div>
+        
+        <div class="success">
+            <strong>✅ You're Ready!</strong> The search box, filters, and all interactive features should now work properly.
+        </div>
+        
+        <h2>🔍 Testing the Application</h2>
+        
+        <p><strong>Try these features to make sure everything works:</strong></p>
+        <ul>
+            <li>Type in the search box (e.g., "LEAP", "online", "free")</li>
+            <li>Click the filter buttons (Format, Price, Type)</li>
+            <li>Click on course or resource cards to see details</li>
+            <li>Switch between "All", "Courses", and "Resources" tabs</li>
+        </ul>
+        
+        <h2>❌ Troubleshooting</h2>
+        
+        <h3>Search Not Working?</h3>
+        <ol>
+            <li><strong>Check the browser console:</strong>
+                <ul>
+                    <li>Press <strong>F12</strong> to open Developer Tools</li>
+                    <li>Click the <strong>Console</strong> tab</li>
+                    <li>Look for these messages:
+                        <div class="file-list" style="margin-top: 10px;">
+                            ✓ Pallium Canada app.js loaded successfully<br>
+                            ✓ Initializing Pallium Canada Product Catalogue...<br>
+                            Total courses loaded: XX<br>
+                            Total resources loaded: XX<br>
+                            ✓ Setting up event listeners...
+                        </div>
+                    </li>
+                </ul>
+            </li>
+            <li><strong>If you see errors about app.js:</strong>
+                <ul>
+                    <li>Make sure <code>app.js</code> is in the same folder as <code>index.html</code></li>
+                    <li>Check that the file is named exactly <code>app.js</code> (not app.js.txt)</li>
+                </ul>
+            </li>
+            <li><strong>Clear your browser cache:</strong>
+                <ul>
+                    <li>Press <strong>Ctrl+Shift+R</strong> (Windows) or <strong>Cmd+Shift+R</strong> (Mac)</li>
+                </ul>
+            </li>
+        </ol>
+        
+        <h3>Use the Test Page</h3>
+        <p>Open <code>TEST_PAGE.html</code> in your browser to run automated diagnostics.</p>
+        
+        <h2>🌐 For Web Server Deployment</h2>
+        
+        <div class="step">
+            <strong>Upload Both Files</strong>
+            <p>Upload <code>index.html</code> and <code>app.js</code> to your web server in the same directory.</p>
+        </div>
+        
+        <div class="step">
+            <strong>Set Correct Permissions</strong>
+            <p>Make sure both files have read permissions (usually 644 on Linux servers).</p>
+        </div>
+        
+        <div class="step">
+            <strong>Access via URL</strong>
+            <p>Navigate to your website URL to view the catalogue.</p>
+        </div>
+        
+        <h2>📋 Features Included</h2>
+        
+        <ul>
+            <li><strong>Real-time Search:</strong> Searches across names, descriptions, topics, audience, and more</li>
+            <li><strong>Advanced Filters:</strong> Filter by type, format, and pricing</li>
+            <li><strong>Course Comparison:</strong> Compare multiple courses side-by-side</li>
+            <li><strong>Responsive Design:</strong> Works on desktop, tablet, and mobile</li>
+            <li><strong>Accessibility:</strong> White background for better contrast</li>
+            <li><strong>Pallium Branding:</strong> Official colors and logo</li>
+        </ul>
+        
+        <h2>💡 Tips</h2>
+        
+        <ul>
+            <li>Search terms are case-insensitive</li>
+            <li>You can combine search with filters for precise results</li>
+            <li>Click course cards to view full details</li>
+            <li>Use checkboxes to compare courses</li>
+            <li>All 19 LEAP courses and 17 resources are included</li>
+        </ul>
+        
+        <h2>📞 Need More Help?</h2>
+        
+        <p>If you're still having issues:</p>
+        <ol>
+            <li>Open TEST_PAGE.html to run diagnostics</li>
+            <li>Check BRANDING_UPDATES.md for detailed documentation</li>
+            <li>Make sure you're using a modern browser (Chrome, Firefox, Safari, Edge)</li>
+            <li>Try opening the files in a different browser</li>
+        </ol>
+        
+        <div class="success" style="margin-top: 40px;">
+            <strong>Ready to get started?</strong><br>
+            Make sure index.html and app.js are together, then open index.html!
+        </div>
+    </div>
+</body>
+</html>
